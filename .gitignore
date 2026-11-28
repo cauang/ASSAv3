@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+*.pyc
+src/parsetab.py
+src/parser.out
+.DS_Store
